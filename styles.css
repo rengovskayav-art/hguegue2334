@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f6f9f7;
+  color: #333;
+  line-height: 1,9;
+}
+
+header {
+  background-color: #fff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 15px 5px rgba(80, 214, 8, 0.1);
+  margin: 30px;
+}
+
+header h1 {
+  color: #2e7d5b;
+}
+
+nav a {
+  margin: 10px;
+  color: #2e7d5b;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: none;
+}
+
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+section h2 {
+  color: #2e7d5b;
+  margin-bottom: 20px;
+}
+
+
+#products {
+  display: grid;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.product {
+  background-color: #eef6f1;
+  border-radius: 10px;
+  width: 300px;
+  margin: 15px;
+  padding: 15px;
+  box-shadow: 2px 5px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product h3 {
+  margin: 10px 0 5px;
+  color: #256c52;
+}
+
+.product p {
+  display: block;
+  font-weight: bold;
+  color: #1b5e3d;
+}
+
+form {
+  width: 400px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(219, 192, 192, 0.1);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #2e7d5b;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #256c52;
+}
+
+footer {
+  background-color: #2e7d5b;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
